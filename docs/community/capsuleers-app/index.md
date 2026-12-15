@@ -4,7 +4,7 @@ search:
 
 title: Capsuleers.app
 type: service
-description: Community hub and gameplay toolbox for EVE Online - news and player-written articles, public profiles, a live killboard, live and sovereignty maps, fitting, industry and fleet tools - plus companion desktop apps for Local and D-Scan intel (one with a local AI assistant) and for copying client settings between characters.
+description: Community hub and gameplay toolbox for EVE Online - news and player-written articles, public profiles, a killboard, live and sovereignty maps, fitting, industry, LP store and fleet tools - plus companion desktop apps for Local and D-Scan intel (one with a local AI assistant) and for copying client settings between characters.
 maintainer:
   name: TremalJack
   github: WilliamFalci
@@ -26,6 +26,7 @@ the character belongs to the session and carries the required scope.
 <div class="grid cards" markdown>
 
 - [:octicons-browser-16: __Website__](https://capsuleers.app){ .esi-card-link }
+- [:octicons-browser-16: __Killboard__](https://kb.capsuleers.app){ .esi-card-link }
 - [:simple-discord: __Discord__](https://discord.com/invite/hdbtSFBGD3){ .esi-card-link }
 - [:octicons-download-16: __Capsuleers.Intel__](https://github.com/capsuleers-app/capsuleers.intel/releases/latest){ .esi-card-link }
 - [:octicons-download-16: __Capsuleers.IA__](https://github.com/capsuleers-app/capsuleers.ia/releases/latest){ .esi-card-link }
@@ -43,21 +44,30 @@ the character belongs to the session and carries the required scope.
   network, staging systems and a campaign layer.
 - **Sovereignty timers** — every campaign ESI advertises, running or scheduled, with EVE
   time, local time and a live countdown, filterable and watchable per alliance.
-- **Killboard** — a searchable feed over a 90-day killmail archive, with filters for
-  pilot, corporation, alliance, ship, constellation, region and security band, plus a gate
-  camp radar and a hunting lens over where an entity actually operates.
+- **Killboard** — on its own address, [kb.capsuleers.app](https://kb.capsuleers.app): a
+  searchable feed over the full killmail history, with filters for pilot, corporation,
+  alliance, ship, constellation, region and security band, all-time statistics and
+  month-by-month history for every entity, a gate camp radar and a hunting lens over where
+  an entity actually operates. Killmails can be commented on, with text and GIFs, and
+  reacted to.
 - **Pilot intel** — paste a Local roster or a D-Scan and get a per-pilot read: danger
   rating, playstyle, frequent wingmates, recent hulls.
 
 ## Tools
 
-- **Fitting** — a Pyfa-parity fitting calculator for ships and Upwell structures, with a
-  public fit library. The engine is open source and published separately as
+- **Fitting** — a fitting calculator for ships and Upwell structures whose values are
+  checked against Pyfa: DPS and tank graphs, overheating, the Reactive Armor Hardener,
+  fleet boosts and projected fits, and a public fit library. A fit can be saved straight to
+  your in-game fittings. The engine is open source and published separately as
   [`eve-fit-engine`](https://www.npmjs.com/package/eve-fit-engine).
 - **Industry planner** — a full build tree for any product: material and time with ME/TE,
   rig coverage per family, build-or-buy per line, blueprints and skills required, job
   scheduling across several characters, and a shopping list netted against what is already
   in the right hangar.
+- **LP Store** — every loyalty point store ranked by ISK per LP, the LP you hold on each
+  character, and a converter that shows where CONCORD LP is worth the most once exchanged.
+- **Overview Editor** — create, import and export an overview pack with a live preview of
+  what each tab will show.
 - **Asset matrix** — your whole inventory by system, searchable, valued per item.
 - **Jump range, jump planner and route finder** — capital ranges and routes, stargate
   routes with Thera and Turnur transits, incursion and insurgency warnings along the way.
@@ -67,6 +77,8 @@ the character belongs to the session and carries the required scope.
   preview of each design on the real hull.
 - **Encyclopedia, faction warfare, incursions, market prices** and an incursion ISK/hour
   calculator.
+
+Many tools come with a written guide and a [video walkthrough](https://capsuleers.app/tools/videos).
 
 ## Desktop apps
 
@@ -101,8 +113,8 @@ and Linux, with no account and no telemetry; source is MIT.
 
 ## Streaming
 
-Three OBS browser-source overlays: a live kill feed, a live ship card for one or more
-pilots, and an in-game ISK donation list.
+Four OBS browser-source overlays: a live kill feed, a live ship card for one or more
+pilots, an in-game ISK donation list and a spin wheel.
 
 ## Notes
 
@@ -111,7 +123,7 @@ WebGL implementation of the game's own renderer, so a ship is drawn from the cli
 resources rather than from a static image.
 
 A public [status page](https://capsuleers.app/status) declares what is working, both for
-the five services run here and for the thirteen upstream ones the site depends on.
+the ten services run here and for the thirteen upstream ones the site depends on.
 
 Capsuleers.app is a fan-made site. It is free, it is not affiliated with or endorsed by
 the rights holder, and EVE Online data and materials are used under the EVE Online
