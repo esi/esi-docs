@@ -12,63 +12,35 @@ maintainer:
 
 # zKillboard.com
 
-<figure markdown="span" style="width: 250px; margin: auto;">
-  ![zKillboard.com](https://zkillboard.com/img/logo.png)
+<div markdown="1" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6rem;">
+<figure style="width: 6.3rem; margin: 0;">
+  <img src="https://images.evetech.net/alliances/99007649/logo?size=512" alt="zKillboard alliance logo" style="display: block; width: 100%; background: #000;">
 </figure>
 
-<div class="grid cards" markdown>
+<div class="grid cards" markdown="1" style="flex: 1 1 16rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0;">
 
-- [:octicons-browser-16: __Website__](https://zkillboard.com){ .esi-card-link }
-- [:simple-github: __GitHub__](https://github.com/zKillboard/zKillboard){ .esi-card-link }
-- [:simple-discord: __Discord__](https://discord.gg/sV2kkwg8UD){ .esi-card-link }
-- [:octicons-book-16: __API Wiki__](https://github.com/zKillboard/zKillboard/wiki){ .esi-card-link }
+* [:octicons-browser-16: __Website__](https://zkillboard.com/){ .esi-card-link }
+* [:simple-discord: __Discord__](https://discord.gg/sV2kkwg8UD){ .esi-card-link }
+* [:simple-github: __GitHub__](https://github.com/zKillboard/zKillboard){ .esi-card-link }
+* [:octicons-book-16: __API docs__](https://zkillboard.com/api/docs/){ .esi-card-link }
 
 </div>
-
-## About
+</div>
 
 zKillboard.com is the premier killboard for EVE Online. Track players, corporations, and alliances, analyze battle reports, and monitor PvP anywhere in New Eden.
 
-It aggregates killmails and presents them in a way that helps players quickly answer practical questions:
+Look up a pilot to see what they fly and who they fly with. Check a system for recent kills before you jump in. Keep in mind that some killmails show up late and others never get posted.
 
-- Who is active in a system right now?
-- What ships and doctrines are being used?
-- How has a pilot, corporation, or alliance been performing over time?
+Each killmail shows how the ship was fit, who got the final blow, and what dropped. If you were part of a bigger fight, open the battle report to see what each side lost. You can also follow a war across multiple fights through [public campaigns](https://zkillboard.com/campaigns/).
 
-If you are planning routes, evaluating risk, or reviewing a fight, zKillboard is often the first stop.
+Looking for a particular killmail? [Advanced Search](https://zkillboard.com/asearch/) lets you filter by pilot, ship, system, and date.
 
-## Key Features
+## How killmails get to zKillboard
 
-zKillboard includes a broad set of combat intelligence capabilities. In short, it helps with:
+EVE sends the killmail to the victim and the pilot who landed the final blow. If an NPC lands the final blow, the last player to deal damage gets the attacker’s copy.
 
-- **Tracking entities**: follow activity for players, corporations, alliances, systems, and regions.
-- **Studying engagements**: inspect killmails, losses, and battle outcomes with practical filters.
-- **Operational awareness**: monitor PvP activity trends to support scouting and planning.
-- **Data access and integrations**: consume zKillboard data in other community tools and workflows.
+You can let zKillboard collect the killmails your character receives. CEOs and directors can also share their corporation’s killmails. Anyone with the external killmail link can [post it directly](https://zkillboard.com/post/).
 
-For the full and up to date feature list, see: [zKillboard Features](https://zkillboard.com/information/features/)
+Missing a kill? The [FAQ](https://zkillboard.com/information/faq/) explains why some kills never make it to zKillboard.
 
-## Common Use Cases
-
-- **Scouting and travel planning**: check recent losses and kills in choke points before moving assets.
-- **Target research**: inspect an opponent's recent fits, fleet composition, and active time windows.
-- **After action review**: validate battle reports, compare fittings, and identify tactical mistakes.
-- **Alliance intelligence**: monitor regional activity trends and strategic hotspots.
-
-## Integrations and API
-
-zKillboard provides API and data endpoints that many EVE tools consume for killmail and intelligence workflows.
-
-- API and data documentation: [zKillboard Wiki](https://github.com/zKillboard/zKillboard/wiki)
-- Source code and issues: [zKillboard GitHub](https://github.com/zKillboard/zKillboard)
-
-When building against zKillboard data, review endpoint limits and caching behavior documented in the wiki.
-
-## Community and Support
-
-- Discord support: [zKillboard Discord](https://discord.gg/sV2kkwg8UD)
-- Project updates and issue tracking: [GitHub repository](https://github.com/zKillboard/zKillboard)
-
-<hr/>
-
-If you have questions or need help, the zKillboard Discord is the best place to ask.
+Questions? Ask us on [Discord](https://discord.gg/sV2kkwg8UD).
