@@ -23,7 +23,7 @@ transformations. It has two parts:
 The repository ships none of CCP's files. Each developer builds and hosts their own
 copy. The ship art belongs to CCP and is covered by the Content Creation Terms.
 
-![A Dominix turning in the viewer](dominix.gif)
+![A Dominix turning in the viewer](dominix.webp)
 
 <div class="grid cards" markdown>
 
