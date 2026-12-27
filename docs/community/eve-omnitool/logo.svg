@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="EVE Omnitool">
+    <rect width="32" height="32" rx="6" fill="#05080f"/>
+    <circle cx="16" cy="16" r="11" fill="#38bdf8" opacity="0.12"/>
+    <circle cx="16" cy="16" r="10.5" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <path d="M 20.5 10.8 A 6.2 6.2 0 1 0 21.4 19.6"
+          fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="16" cy="16" r="2.2" fill="#38bdf8"/>
+</svg>
